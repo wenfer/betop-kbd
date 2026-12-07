@@ -1,15 +1,14 @@
-# 北通国风 84 三模机械键盘 — 自维护驱动与固件分析方案
+# 北通国风 84 三模机械键盘 — 跨平台开源驱动
 
-针对 **北通国风 84 三模机械键盘**（`05ac:024f`，主控 `HFD80CP100` / `SN32F290` V1.20）的自维护驱动软件与开源固件评估工程。**纯 Python 3.12 标准库实现，零第三方依赖。**
+针对 **北通国风 84 三模机械键盘**（`05ac:024f`，支持 **USB 有线** 与 **2.4G 无线**）的跨平台开源驱动与可视化控制台，提供零依赖 Python CLI / Web 面板与原生 Tauri v2 桌面客户端。
 
 ## 功能特性
 
-- **零依赖 Python 驱动库 + CLI (`betop_kbd`)**：通过 Linux `/dev/hidraw*` 直接收发 `0xFF13` 64 字节 Feature Report。
-- **本地可视化 Web 控制台**：82 键物理布局画布，支持 20 种灯效、单键 RGB 上色、Base/Fn 双层改键、宏编辑、5 档防抖延迟、配置 JSON 导入导出。
-- **Linux 生态集成**：提供非root `udev` 权限规则与 `hid_apple fnmode=2` 修复配置（解决 F1–F12/Fn 错乱）。
-- **协议与固件文档**：
-  - [0xFF13 通信协议文档](docs/PROTOCOL.md)
-  - [V1.20 固件分析与 QMK 移植评估](docs/FIRMWARE_QMK_ASSESSMENT.md)
+- **双模完整驱动支持**：同时支持 USB 有线（`0xFF13` 64 字节 Feature Report）与 2.4G 无线接收器（`0xFF60` 33 字节协议），支持 **2.4G 实时电量读取**。
+- **可视化控制台（支持灯效热重载）**：82 键物理布局画布，支持 20 种灯效（含背光开关与参数实时热重载）、单键 RGB 上色、Base/Fn 双层改键、宏编辑、5 档防抖延迟与配置 JSON 导入导出。
+- **跨平台原生客户端 (Tauri v2 + Rust)**：一套前端界面同时驱动 Linux（原生 `/dev/hidraw`）、Windows 与 macOS（`hidapi`），并提供开箱即用的 Linux `.deb` 安装包。
+- **Linux 生态集成**：自动部署非 root `udev` 权限规则与 `hid_apple fnmode=2` 修复配置（解决 2.4G 下 F1–F12/Fn 错乱）。
+- **通信协议文档**：[USB & 2.4G HID 通信协议文档](docs/PROTOCOL.md)
 
 ## 快速开始
 
