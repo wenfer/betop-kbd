@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "betop-kbd"
+version = "0.1.0"
+description = "Self-maintained Linux/cross-platform HID driver, CLI, and Web UI for Betop Guofeng 84 (HFD80CP100/SN32F290)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+betop-kbd = "betop_kbd.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["betop_kbd*"]
+
+[tool.setuptools.package-data]
+betop_kbd = ["data/*.json", "static/*"]

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>北通国风 84 · 键盘控制台</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1 class="brand-title">北通国风 84</h1>
+      <span class="brand-sub">HFD80CP100 · V1.20</span>
+    </div>
+    <div class="topbar-status">
+      <button type="button" class="mode-pill battery-btn" id="battery-pill" title="点击刷新键盘电量">
+        <span class="status-icon" id="battery-icon" aria-hidden="true"></span>
+        <span id="battery-text">电量检测中…</span>
+      </button>
+      <div class="mode-pill is-win" id="sysmode-pill" title="Linux 下键盘标准模式为 Win 模式（Fn+W 为 Win，Fn+E 为 Mac）">
+        <span class="status-icon" id="sysmode-icon" aria-hidden="true"></span>
+        <span id="sysmode-text">Win 模式 · Linux</span>
+      </div>
+      <div class="status-pill" id="status-bar" role="status" aria-live="polite">
+        <span class="status-icon" id="status-icon" aria-hidden="true"></span>
+        <span id="status-text">正在检测键盘…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="feedback-banner" id="feedback-banner" role="status" aria-live="polite" hidden>
+      <span class="feedback-icon" id="feedback-icon" aria-hidden="true"></span>
+      <span class="feedback-text" id="feedback-text"></span>
+      <button type="button" class="feedback-close" id="feedback-close" aria-label="关闭提示">×</button>
+    </div>
+
+    <section class="kbd-stage" aria-label="键盘物理布局预览与选择">
+      <div class="stage-header">
+        <span class="stage-title" id="stage-hint">实时灯效预览</span>
+        <span class="stage-badge" id="stage-badge" hidden></span>
+      </div>
+      <div class="kbd-tray" id="kbd-tray">
+        <div class="kbd-canvas" id="kbd-canvas" role="group" aria-label="北通国风 84 物理键位图"></div>
+      </div>
+    </section>
+
+    <nav class="segmented-wrap" aria-label="功能分区">
+      <div class="segmented" id="tabs" role="tablist" aria-label="功能分区">
+        <button type="button" class="seg-btn active" role="tab" id="tab-light" aria-selected="true" aria-controls="panel-light" data-tab="light">灯效</button>
+        <button type="button" class="seg-btn" role="tab" id="tab-perkey" aria-selected="false" aria-controls="panel-perkey" tabindex="-1" data-tab="perkey">单键灯色</button>
+        <button type="button" class="seg-btn" role="tab" id="tab-keymap" aria-selected="false" aria-controls="panel-keymap" tabindex="-1" data-tab="keymap">按键映射</button>
+        <button type="button" class="seg-btn" role="tab" id="tab-macro" aria-selected="false" aria-controls="panel-macro" tabindex="-1" data-tab="macro">宏</button>
+        <button type="button" class="seg-btn" role="tab" id="tab-system" aria-selected="false" aria-controls="panel-system" tabindex="-1" data-tab="system">系统设置</button>
+      </div>
+    </nav>
+
+    <section class="panel active" id="panel-light" role="tabpanel" aria-labelledby="tab-light">
+      <div class="group-card">
+        <div class="setting-row">
+          <label class="row-label" for="light-enabled">背光总开关</label>
+          <div class="row-control inline-controls">
+            <label class="switch-label">
+              <input type="checkbox" id="light-enabled" role="switch" checked>
+              <span id="light-enabled-label">开启背光（硬件 Fn 开关灯不会主动回传，可用此同步）</span>
+            </label>
+          </div>
+        </div>
+        <div id="light-params-group">
+          <div class="setting-row">
+            <label class="row-label" for="light-mode">灯效模式</label>
+            <div class="row-control">
+              <select id="light-mode"></select>
+            </div>
+          </div>
+        <div class="setting-row">
+          <label class="row-label" for="light-color">灯光颜色</label>
+          <div class="row-control inline-controls">
+            <input type="color" id="light-color" value="#b83b1a" aria-label="选择灯光颜色">
+            <div class="swatch-row" aria-label="预设颜色">
+              <button type="button" class="swatch" data-color="#b83b1a" style="background:#b83b1a" aria-label="朱砂红"></button>
+              <button type="button" class="swatch" data-color="#d97706" style="background:#d97706" aria-label="琥珀金"></button>
+              <button type="button" class="swatch" data-color="#0f766e" style="background:#0f766e" aria-label="青瓷绿"></button>
+              <button type="button" class="swatch" data-color="#1d4ed8" style="background:#1d4ed8" aria-label="霁蓝"></button>
+              <button type="button" class="swatch" data-color="#f5f3ef" style="background:#f5f3ef" aria-label="月白"></button>
+            </div>
+            <label class="switch-label">
+              <input type="checkbox" id="light-rainbow" role="switch">
+              <span>七彩循环</span>
+            </label>
+          </div>
+        </div>
+        <div class="setting-row">
+          <label class="row-label" for="light-brightness">亮度 <span class="mono-val" id="val-brightness">5</span> / 5</label>
+          <div class="row-control">
+            <input type="range" id="light-brightness" min="0" max="5" value="5">
+          </div>
+        </div>
+        <div class="setting-row">
+          <label class="row-label" for="light-speed">速度 <span class="mono-val" id="val-speed">3</span> / 5</label>
+          <div class="row-control">
+            <input type="range" id="light-speed" min="1" max="5" value="3">
+          </div>
+        </div>
+        <div class="setting-row">
+          <label class="row-label" for="light-direction">流动方向</label>
+          <div class="row-control">
+            <select id="light-direction">
+              <option value="0">正向（左至右）</option>
+              <option value="1">反向（右至左）</option>
+            </select>
+          </div>
+        </div>
+        </div>
+      </div>
+      <p class="helper-text">开启背光后，修改模式、颜色、亮度、速度或方向将自动实时同步到键盘。</p>
+      <div class="panel-footer">
+        <button type="button" class="btn primary" id="btn-apply-light">立即同步灯效</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-perkey" role="tabpanel" aria-labelledby="tab-perkey" hidden>
+      <div class="group-card">
+        <div class="setting-row">
+          <label class="row-label" for="perkey-color">画笔颜色</label>
+          <div class="row-control inline-controls">
+            <input type="color" id="perkey-color" value="#0f766e" aria-label="选择单键画笔颜色">
+            <div class="swatch-row" aria-label="单键预设色">
+              <button type="button" class="swatch perkey-swatch" data-color="#b83b1a" style="background:#b83b1a" aria-label="朱砂红"></button>
+              <button type="button" class="swatch perkey-swatch" data-color="#0f766e" style="background:#0f766e" aria-label="青瓷绿"></button>
+              <button type="button" class="swatch perkey-swatch" data-color="#1d4ed8" style="background:#1d4ed8" aria-label="霁蓝"></button>
+              <button type="button" class="swatch perkey-swatch" data-color="#f5f3ef" style="background:#f5f3ef" aria-label="月白"></button>
+            </div>
+          </div>
+        </div>
+        <div class="setting-row">
+          <span class="row-label">批量操作</span>
+          <div class="row-control inline-controls">
+            <button type="button" class="btn" id="btn-perkey-fill">全键填充</button>
+            <button type="button" class="btn" id="btn-perkey-clear">全键熄灭</button>
+          </div>
+        </div>
+      </div>
+      <p class="helper-text">在上方键位图上点击或键盘回车选中任意按键，即可为其独立上色。</p>
+      <div class="panel-footer">
+        <button type="button" class="btn primary" id="btn-apply-perkey">写入单键灯色</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-keymap" role="tabpanel" aria-labelledby="tab-keymap" hidden>
+      <div class="group-card">
+        <div class="setting-row">
+          <label class="row-label" for="remap-layer">编辑层</label>
+          <div class="row-control">
+            <select id="remap-layer">
+              <option value="base">基础层 (Base)</option>
+              <option value="fn">Fn 组合层</option>
+            </select>
+          </div>
+        </div>
+        <div class="setting-row">
+          <span class="row-label">当前选中按键</span>
+          <div class="row-control">
+            <span id="selected-key-label" class="key-readout">请在上方键盘图中点击一个按键</span>
+          </div>
+        </div>
+        <div class="setting-row">
+          <label class="row-label" for="remap-target">目标键值</label>
+          <div class="row-control inline-controls">
+            <select id="remap-target"></select>
+            <input type="text" id="remap-custom" placeholder="或输入组合键，如 CTRL+C" aria-label="自定义组合键">
+          </div>
+        </div>
+        <div class="setting-row">
+          <span class="row-label">暂存操作</span>
+          <div class="row-control inline-controls">
+            <button type="button" class="btn" id="btn-stage-remap">暂存此键</button>
+            <button type="button" class="btn" id="btn-clear-remap">清空暂存</button>
+            <span class="muted-note" id="staged-count">当前层已暂存 0 项</span>
+          </div>
+        </div>
+      </div>
+      <div class="panel-footer">
+        <button type="button" class="btn primary" id="btn-apply-keymap">写入当前层映射</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-macro" role="tabpanel" aria-labelledby="tab-macro" hidden>
+      <div class="group-card">
+        <div class="setting-row">
+          <label class="row-label" for="macro-id">宏槽位 (0–15)</label>
+          <div class="row-control inline-controls">
+            <input type="number" id="macro-id" min="0" max="15" value="0">
+            <button type="button" class="btn" id="btn-add-macro-step">添加单击对</button>
+            <button type="button" class="btn" id="btn-add-single-step">添加单步</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="macro-list" id="macro-step-list" aria-label="宏动作步骤列表"></div>
+
+      <details class="inspector-details">
+        <summary>高级：原始 JSON 数据</summary>
+        <textarea id="macro-json" rows="5" aria-label="宏动作原始 JSON"></textarea>
+      </details>
+
+      <div class="panel-footer">
+        <button type="button" class="btn primary" id="btn-apply-macro">写入宏</button>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-system" role="tabpanel" aria-labelledby="tab-system" hidden>
+      <div class="group-card">
+        <div class="setting-row">
+          <label class="row-label" for="sys-osmode">系统模式显示</label>
+          <div class="row-control inline-controls">
+            <select id="sys-osmode">
+              <option value="auto">自动识别（Linux 归为 Win 模式）</option>
+              <option value="win">Win 模式（Windows / Linux）</option>
+              <option value="mac">Mac 模式（macOS）</option>
+            </select>
+            <span class="muted-note">硬件切换：Fn+W (Win) / Fn+E (Mac)</span>
+          </div>
+        </div>
+        <div class="setting-row">
+          <label class="row-label" for="sys-debounce">按键防抖延迟</label>
+          <div class="row-control">
+            <select id="sys-debounce"></select>
+          </div>
+        </div>
+        <div class="setting-row">
+          <label class="row-label" for="sys-sleep">无线休眠时间（分钟）</label>
+          <div class="row-control">
+            <input type="number" id="sys-sleep" min="1" max="60" value="5">
+          </div>
+        </div>
+        <div class="setting-row">
+          <label class="row-label" for="sys-winlock">锁定 Win 键</label>
+          <div class="row-control">
+            <label class="switch-label">
+              <input type="checkbox" id="sys-winlock" role="switch">
+              <span>游戏时禁用左 Win 键</span>
+            </label>
+          </div>
+        </div>
+        <div class="setting-row">
+          <span class="row-label">配置文件</span>
+          <div class="row-control inline-controls">
+            <a class="btn" id="btn-export-profile" href="/api/profile/export">导出配置…</a>
+            <button type="button" class="btn" id="btn-import-profile">导入配置…</button>
+            <input type="file" id="import-file" accept=".json" hidden>
+            <button type="button" class="btn danger" id="btn-reset-light">恢复默认灯效…</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-card" id="linux-guide">
+        <div class="info-card-body" id="linux-guide-text"></div>
+        <button type="button" class="btn" id="btn-copy-udev">复制授权命令</button>
+      </div>
+
+      <details class="inspector-details" id="packet-inspector">
+        <summary>HID 报文诊断信息</summary>
+        <pre class="packet-pre" id="log-box">尚无发送记录。</pre>
+      </details>
+
+      <div class="panel-footer">
+        <button type="button" class="btn primary" id="btn-apply-settings">保存系统设置</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

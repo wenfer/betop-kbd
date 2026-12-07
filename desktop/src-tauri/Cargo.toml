@@ -1,0 +1,24 @@
+[package]
+name = "betop-kbd"
+version = "0.1.0"
+description = "Self-maintained cross-platform HID driver for Betop Guofeng 84 (HFD80CP100/SN32F290)"
+authors = ["betop-kbd contributors"]
+edition = "2021"
+
+[lib]
+name = "betop_kbd_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"
+
+[target.'cfg(not(target_os = "linux"))'.dependencies]
+hidapi = "2"

@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -e
+
+if command -v udevadm >/dev/null 2>&1; then
+  udevadm control --reload-rules || true
+  udevadm trigger --subsystem-match=hidraw || true
+fi
+
+if [ -w /sys/module/hid_apple/parameters/fnmode ]; then
+  echo 2 > /sys/module/hid_apple/parameters/fnmode || true
+fi
+
+if command -v update-initramfs >/dev/null 2>&1; then
+  update-initramfs -u || true
+fi
+
+exit 0

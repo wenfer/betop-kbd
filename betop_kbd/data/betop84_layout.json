@@ -1,0 +1,1560 @@
+{
+  "device": {
+    "name": "北通国风机械键盘 84",
+    "vid": 1452,
+    "pid": 591,
+    "usage_page": 65299,
+    "usage": 1,
+    "firmware_version": 120,
+    "cmd_delay_ms": 35,
+    "rows": 6,
+    "cols": 20,
+    "canvas": {
+      "width": 800,
+      "height": 300
+    },
+    "features": {
+      "fn_layer": true,
+      "sleep_time": true,
+      "key_respondtime": true,
+      "macro": true,
+      "light_mode": true,
+      "user_light": true,
+      "custom_light": true,
+      "music": true,
+      "screen": false
+    },
+    "light_defaults": {
+      "mode": 11,
+      "brightness": 5,
+      "speed": 3,
+      "brightness_max": 5,
+      "speed_max": 5
+    }
+  },
+  "keys": [
+    {
+      "code": 41,
+      "code_hex": "0x29",
+      "name": "Esc",
+      "desc": "Esc",
+      "key_index": 1,
+      "light_index": 1,
+      "row": 0,
+      "col": 1,
+      "rect": {
+        "left": 71,
+        "top": 24,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 58,
+      "code_hex": "0x3a",
+      "name": "F1",
+      "desc": "F1",
+      "key_index": 2,
+      "light_index": 2,
+      "row": 0,
+      "col": 2,
+      "rect": {
+        "left": 121,
+        "top": 24,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 59,
+      "code_hex": "0x3b",
+      "name": "F2",
+      "desc": "F2",
+      "key_index": 3,
+      "light_index": 3,
+      "row": 0,
+      "col": 3,
+      "rect": {
+        "left": 162,
+        "top": 24,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 60,
+      "code_hex": "0x3c",
+      "name": "F3",
+      "desc": "F3",
+      "key_index": 4,
+      "light_index": 4,
+      "row": 0,
+      "col": 4,
+      "rect": {
+        "left": 201,
+        "top": 24,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 61,
+      "code_hex": "0x3d",
+      "name": "F4",
+      "desc": "F4",
+      "key_index": 5,
+      "light_index": 5,
+      "row": 0,
+      "col": 5,
+      "rect": {
+        "left": 242,
+        "top": 24,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 62,
+      "code_hex": "0x3e",
+      "name": "F5",
+      "desc": "F5",
+      "key_index": 6,
+      "light_index": 6,
+      "row": 0,
+      "col": 6,
+      "rect": {
+        "left": 292,
+        "top": 24,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 63,
+      "code_hex": "0x3f",
+      "name": "F6",
+      "desc": "F6",
+      "key_index": 7,
+      "light_index": 7,
+      "row": 0,
+      "col": 7,
+      "rect": {
+        "left": 333,
+        "top": 24,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 64,
+      "code_hex": "0x40",
+      "name": "F7",
+      "desc": "F7",
+      "key_index": 8,
+      "light_index": 8,
+      "row": 0,
+      "col": 8,
+      "rect": {
+        "left": 373,
+        "top": 24,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 65,
+      "code_hex": "0x41",
+      "name": "F8",
+      "desc": "F8",
+      "key_index": 9,
+      "light_index": 9,
+      "row": 0,
+      "col": 9,
+      "rect": {
+        "left": 414,
+        "top": 24,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 66,
+      "code_hex": "0x42",
+      "name": "F9",
+      "desc": "F9",
+      "key_index": 10,
+      "light_index": 10,
+      "row": 0,
+      "col": 10,
+      "rect": {
+        "left": 465,
+        "top": 24,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 67,
+      "code_hex": "0x43",
+      "name": "F10",
+      "desc": "F10",
+      "key_index": 11,
+      "light_index": 11,
+      "row": 0,
+      "col": 11,
+      "rect": {
+        "left": 505,
+        "top": 24,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 68,
+      "code_hex": "0x44",
+      "name": "F11",
+      "desc": "F11",
+      "key_index": 12,
+      "light_index": 12,
+      "row": 0,
+      "col": 12,
+      "rect": {
+        "left": 546,
+        "top": 24,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 69,
+      "code_hex": "0x45",
+      "name": "F12",
+      "desc": "F12",
+      "key_index": 13,
+      "light_index": 13,
+      "row": 0,
+      "col": 13,
+      "rect": {
+        "left": 586,
+        "top": 24,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 76,
+      "code_hex": "0x4c",
+      "name": "del",
+      "desc": "del",
+      "key_index": 119,
+      "light_index": 119,
+      "row": 0,
+      "col": 14,
+      "rect": {
+        "left": 635,
+        "top": 24,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 53,
+      "code_hex": "0x35",
+      "name": "~`",
+      "desc": "~`",
+      "key_index": 19,
+      "light_index": 19,
+      "row": 1,
+      "col": 1,
+      "rect": {
+        "left": 71,
+        "top": 75,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 30,
+      "code_hex": "0x1e",
+      "name": "!1",
+      "desc": "!1",
+      "key_index": 20,
+      "light_index": 20,
+      "row": 1,
+      "col": 2,
+      "rect": {
+        "left": 112,
+        "top": 75,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 31,
+      "code_hex": "0x1f",
+      "name": "@2",
+      "desc": "@2",
+      "key_index": 21,
+      "light_index": 21,
+      "row": 1,
+      "col": 3,
+      "rect": {
+        "left": 153,
+        "top": 75,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 32,
+      "code_hex": "0x20",
+      "name": "#3",
+      "desc": "#3",
+      "key_index": 22,
+      "light_index": 22,
+      "row": 1,
+      "col": 4,
+      "rect": {
+        "left": 193,
+        "top": 75,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 33,
+      "code_hex": "0x21",
+      "name": "$4",
+      "desc": "$4",
+      "key_index": 23,
+      "light_index": 23,
+      "row": 1,
+      "col": 5,
+      "rect": {
+        "left": 233,
+        "top": 75,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 34,
+      "code_hex": "0x22",
+      "name": "%5",
+      "desc": "%5",
+      "key_index": 24,
+      "light_index": 24,
+      "row": 1,
+      "col": 6,
+      "rect": {
+        "left": 273,
+        "top": 75,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 35,
+      "code_hex": "0x23",
+      "name": "^6",
+      "desc": "^6",
+      "key_index": 25,
+      "light_index": 25,
+      "row": 1,
+      "col": 7,
+      "rect": {
+        "left": 313,
+        "top": 75,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 36,
+      "code_hex": "0x24",
+      "name": "&7",
+      "desc": "&7",
+      "key_index": 26,
+      "light_index": 26,
+      "row": 1,
+      "col": 8,
+      "rect": {
+        "left": 354,
+        "top": 75,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 37,
+      "code_hex": "0x25",
+      "name": "*8",
+      "desc": "*8",
+      "key_index": 27,
+      "light_index": 27,
+      "row": 1,
+      "col": 9,
+      "rect": {
+        "left": 395,
+        "top": 75,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 38,
+      "code_hex": "0x26",
+      "name": "(9",
+      "desc": "(9",
+      "key_index": 28,
+      "light_index": 28,
+      "row": 1,
+      "col": 10,
+      "rect": {
+        "left": 435,
+        "top": 75,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 39,
+      "code_hex": "0x27",
+      "name": ")0",
+      "desc": ")0",
+      "key_index": 29,
+      "light_index": 29,
+      "row": 1,
+      "col": 11,
+      "rect": {
+        "left": 475,
+        "top": 75,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 45,
+      "code_hex": "0x2d",
+      "name": "_-",
+      "desc": "_-",
+      "key_index": 30,
+      "light_index": 30,
+      "row": 1,
+      "col": 12,
+      "rect": {
+        "left": 515,
+        "top": 75,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 46,
+      "code_hex": "0x2e",
+      "name": "+=",
+      "desc": "+=",
+      "key_index": 31,
+      "light_index": 31,
+      "row": 1,
+      "col": 13,
+      "rect": {
+        "left": 556,
+        "top": 75,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 42,
+      "code_hex": "0x2a",
+      "name": "Backspace",
+      "desc": "Backspace",
+      "key_index": 103,
+      "light_index": 103,
+      "row": 1,
+      "col": 14,
+      "rect": {
+        "left": 596,
+        "top": 75,
+        "width": 79,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 74,
+      "code_hex": "0x4a",
+      "name": "home",
+      "desc": "home",
+      "key_index": 117,
+      "light_index": 117,
+      "row": 1,
+      "col": 15,
+      "rect": {
+        "left": 694,
+        "top": 75,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 43,
+      "code_hex": "0x2b",
+      "name": "Tab",
+      "desc": "Tab",
+      "key_index": 37,
+      "light_index": 37,
+      "row": 2,
+      "col": 1,
+      "rect": {
+        "left": 71,
+        "top": 116,
+        "width": 61,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 20,
+      "code_hex": "0x14",
+      "name": "Q",
+      "desc": "Q",
+      "key_index": 38,
+      "light_index": 38,
+      "row": 2,
+      "col": 2,
+      "rect": {
+        "left": 133,
+        "top": 116,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 26,
+      "code_hex": "0x1a",
+      "name": "W",
+      "desc": "W",
+      "key_index": 39,
+      "light_index": 39,
+      "row": 2,
+      "col": 3,
+      "rect": {
+        "left": 174,
+        "top": 116,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 8,
+      "code_hex": "0x8",
+      "name": "E",
+      "desc": "E",
+      "key_index": 40,
+      "light_index": 40,
+      "row": 2,
+      "col": 4,
+      "rect": {
+        "left": 214,
+        "top": 116,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 21,
+      "code_hex": "0x15",
+      "name": "R",
+      "desc": "R",
+      "key_index": 41,
+      "light_index": 41,
+      "row": 2,
+      "col": 5,
+      "rect": {
+        "left": 254,
+        "top": 116,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 23,
+      "code_hex": "0x17",
+      "name": "T",
+      "desc": "T",
+      "key_index": 42,
+      "light_index": 42,
+      "row": 2,
+      "col": 6,
+      "rect": {
+        "left": 294,
+        "top": 116,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 28,
+      "code_hex": "0x1c",
+      "name": "Y",
+      "desc": "Y",
+      "key_index": 43,
+      "light_index": 43,
+      "row": 2,
+      "col": 7,
+      "rect": {
+        "left": 334,
+        "top": 116,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 24,
+      "code_hex": "0x18",
+      "name": "U",
+      "desc": "U",
+      "key_index": 44,
+      "light_index": 44,
+      "row": 2,
+      "col": 8,
+      "rect": {
+        "left": 374,
+        "top": 116,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 12,
+      "code_hex": "0xc",
+      "name": "I",
+      "desc": "I",
+      "key_index": 45,
+      "light_index": 45,
+      "row": 2,
+      "col": 9,
+      "rect": {
+        "left": 415,
+        "top": 116,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 18,
+      "code_hex": "0x12",
+      "name": "O",
+      "desc": "O",
+      "key_index": 46,
+      "light_index": 46,
+      "row": 2,
+      "col": 10,
+      "rect": {
+        "left": 456,
+        "top": 116,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 19,
+      "code_hex": "0x13",
+      "name": "P",
+      "desc": "P",
+      "key_index": 47,
+      "light_index": 47,
+      "row": 2,
+      "col": 11,
+      "rect": {
+        "left": 496,
+        "top": 116,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 47,
+      "code_hex": "0x2f",
+      "name": "{[",
+      "desc": "{[",
+      "key_index": 48,
+      "light_index": 48,
+      "row": 2,
+      "col": 12,
+      "rect": {
+        "left": 537,
+        "top": 116,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 48,
+      "code_hex": "0x30",
+      "name": "}}",
+      "desc": "}}",
+      "key_index": 49,
+      "light_index": 49,
+      "row": 2,
+      "col": 13,
+      "rect": {
+        "left": 576,
+        "top": 116,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 49,
+      "code_hex": "0x31",
+      "name": "|\\",
+      "desc": "|\\",
+      "key_index": 67,
+      "light_index": 67,
+      "row": 2,
+      "col": 14,
+      "rect": {
+        "left": 616,
+        "top": 116,
+        "width": 59,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 75,
+      "code_hex": "0x4b",
+      "name": "page up",
+      "desc": "page up",
+      "key_index": 118,
+      "light_index": 118,
+      "row": 2,
+      "col": 15,
+      "rect": {
+        "left": 694,
+        "top": 116,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 57,
+      "code_hex": "0x39",
+      "name": "CapsLock",
+      "desc": "CapsLock",
+      "key_index": 55,
+      "light_index": 55,
+      "row": 3,
+      "col": 1,
+      "rect": {
+        "left": 71,
+        "top": 156,
+        "width": 71,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 4,
+      "code_hex": "0x4",
+      "name": "A",
+      "desc": "A",
+      "key_index": 56,
+      "light_index": 56,
+      "row": 3,
+      "col": 2,
+      "rect": {
+        "left": 142,
+        "top": 156,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 22,
+      "code_hex": "0x16",
+      "name": "S",
+      "desc": "S",
+      "key_index": 57,
+      "light_index": 57,
+      "row": 3,
+      "col": 3,
+      "rect": {
+        "left": 182,
+        "top": 156,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 7,
+      "code_hex": "0x7",
+      "name": "D",
+      "desc": "D",
+      "key_index": 58,
+      "light_index": 58,
+      "row": 3,
+      "col": 4,
+      "rect": {
+        "left": 222,
+        "top": 156,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 9,
+      "code_hex": "0x9",
+      "name": "F",
+      "desc": "F",
+      "key_index": 59,
+      "light_index": 59,
+      "row": 3,
+      "col": 5,
+      "rect": {
+        "left": 262,
+        "top": 156,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 10,
+      "code_hex": "0xa",
+      "name": "G",
+      "desc": "G",
+      "key_index": 60,
+      "light_index": 60,
+      "row": 3,
+      "col": 6,
+      "rect": {
+        "left": 303,
+        "top": 156,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 11,
+      "code_hex": "0xb",
+      "name": "H",
+      "desc": "H",
+      "key_index": 61,
+      "light_index": 61,
+      "row": 3,
+      "col": 7,
+      "rect": {
+        "left": 343,
+        "top": 156,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 13,
+      "code_hex": "0xd",
+      "name": "J",
+      "desc": "J",
+      "key_index": 62,
+      "light_index": 62,
+      "row": 3,
+      "col": 8,
+      "rect": {
+        "left": 383,
+        "top": 156,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 14,
+      "code_hex": "0xe",
+      "name": "K",
+      "desc": "K",
+      "key_index": 63,
+      "light_index": 63,
+      "row": 3,
+      "col": 9,
+      "rect": {
+        "left": 424,
+        "top": 156,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 15,
+      "code_hex": "0xf",
+      "name": "L",
+      "desc": "L",
+      "key_index": 64,
+      "light_index": 64,
+      "row": 3,
+      "col": 10,
+      "rect": {
+        "left": 464,
+        "top": 156,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 51,
+      "code_hex": "0x33",
+      "name": ":;",
+      "desc": ":;",
+      "key_index": 65,
+      "light_index": 65,
+      "row": 3,
+      "col": 11,
+      "rect": {
+        "left": 504,
+        "top": 156,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 52,
+      "code_hex": "0x34",
+      "name": "\"'",
+      "desc": "\"'",
+      "key_index": 66,
+      "light_index": 66,
+      "row": 3,
+      "col": 12,
+      "rect": {
+        "left": 544,
+        "top": 156,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 40,
+      "code_hex": "0x28",
+      "name": "Enter",
+      "desc": "Enter",
+      "key_index": 85,
+      "light_index": 85,
+      "row": 3,
+      "col": 14,
+      "rect": {
+        "left": 586,
+        "top": 156,
+        "width": 89,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 78,
+      "code_hex": "0x4e",
+      "name": "page down",
+      "desc": "page down",
+      "key_index": 121,
+      "light_index": 121,
+      "row": 3,
+      "col": 15,
+      "rect": {
+        "left": 694,
+        "top": 156,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 225,
+      "code_hex": "0xe1",
+      "name": "Shift_L",
+      "desc": "Shift_L",
+      "key_index": 73,
+      "light_index": 73,
+      "row": 4,
+      "col": 0,
+      "rect": {
+        "left": 71,
+        "top": 196,
+        "width": 93,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 29,
+      "code_hex": "0x1d",
+      "name": "Z",
+      "desc": "Z",
+      "key_index": 74,
+      "light_index": 74,
+      "row": 4,
+      "col": 2,
+      "rect": {
+        "left": 163,
+        "top": 196,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 27,
+      "code_hex": "0x1b",
+      "name": "X",
+      "desc": "X",
+      "key_index": 75,
+      "light_index": 75,
+      "row": 4,
+      "col": 3,
+      "rect": {
+        "left": 203,
+        "top": 196,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 6,
+      "code_hex": "0x6",
+      "name": "C",
+      "desc": "C",
+      "key_index": 76,
+      "light_index": 76,
+      "row": 4,
+      "col": 4,
+      "rect": {
+        "left": 243,
+        "top": 196,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 25,
+      "code_hex": "0x19",
+      "name": "V",
+      "desc": "V",
+      "key_index": 77,
+      "light_index": 77,
+      "row": 4,
+      "col": 5,
+      "rect": {
+        "left": 284,
+        "top": 196,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 5,
+      "code_hex": "0x5",
+      "name": "B",
+      "desc": "B",
+      "key_index": 78,
+      "light_index": 78,
+      "row": 4,
+      "col": 6,
+      "rect": {
+        "left": 324,
+        "top": 196,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 17,
+      "code_hex": "0x11",
+      "name": "N",
+      "desc": "N",
+      "key_index": 79,
+      "light_index": 79,
+      "row": 4,
+      "col": 7,
+      "rect": {
+        "left": 364,
+        "top": 196,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 16,
+      "code_hex": "0x10",
+      "name": "M",
+      "desc": "M",
+      "key_index": 80,
+      "light_index": 80,
+      "row": 4,
+      "col": 8,
+      "rect": {
+        "left": 405,
+        "top": 196,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 54,
+      "code_hex": "0x36",
+      "name": ",<",
+      "desc": ",<",
+      "key_index": 81,
+      "light_index": 81,
+      "row": 4,
+      "col": 9,
+      "rect": {
+        "left": 445,
+        "top": 196,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 55,
+      "code_hex": "0x37",
+      "name": ".>",
+      "desc": ".>",
+      "key_index": 82,
+      "light_index": 82,
+      "row": 4,
+      "col": 10,
+      "rect": {
+        "left": 485,
+        "top": 196,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 56,
+      "code_hex": "0x38",
+      "name": "/?",
+      "desc": "/?",
+      "key_index": 83,
+      "light_index": 83,
+      "row": 4,
+      "col": 11,
+      "rect": {
+        "left": 525,
+        "top": 196,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 229,
+      "code_hex": "0xe5",
+      "name": "Shift_R",
+      "desc": "Shift_R",
+      "key_index": 84,
+      "light_index": 84,
+      "row": 4,
+      "col": 12,
+      "rect": {
+        "left": 565,
+        "top": 196,
+        "width": 72,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 82,
+      "code_hex": "0x52",
+      "name": "↑",
+      "desc": "↑",
+      "key_index": 101,
+      "light_index": 101,
+      "row": 4,
+      "col": 13,
+      "rect": {
+        "left": 646,
+        "top": 206,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 77,
+      "code_hex": "0x4d",
+      "name": "end",
+      "desc": "end",
+      "key_index": 120,
+      "light_index": 120,
+      "row": 4,
+      "col": 14,
+      "rect": {
+        "left": 694,
+        "top": 197,
+        "width": 40,
+        "height": 42
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 224,
+      "code_hex": "0xe0",
+      "name": "Ctrl_L",
+      "desc": "Ctrl_L",
+      "key_index": 91,
+      "light_index": 91,
+      "row": 5,
+      "col": 0,
+      "rect": {
+        "left": 71,
+        "top": 237,
+        "width": 50,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 227,
+      "code_hex": "0xe3",
+      "name": "Win_L",
+      "desc": "Win_L",
+      "key_index": 92,
+      "light_index": 92,
+      "row": 5,
+      "col": 1,
+      "rect": {
+        "left": 121,
+        "top": 237,
+        "width": 50,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 226,
+      "code_hex": "0xe2",
+      "name": "Alt_L",
+      "desc": "Alt_L",
+      "key_index": 93,
+      "light_index": 93,
+      "row": 5,
+      "col": 2,
+      "rect": {
+        "left": 171,
+        "top": 237,
+        "width": 50,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 44,
+      "code_hex": "0x2c",
+      "name": "Space",
+      "desc": "Space",
+      "key_index": 94,
+      "light_index": 94,
+      "row": 5,
+      "col": 6,
+      "rect": {
+        "left": 221,
+        "top": 237,
+        "width": 254,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 230,
+      "code_hex": "0xe6",
+      "name": "Alt_R",
+      "desc": "Alt_R",
+      "key_index": 95,
+      "light_index": 95,
+      "row": 5,
+      "col": 10,
+      "rect": {
+        "left": 475,
+        "top": 237,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 175,
+      "code_hex": "0xAF",
+      "name": "Fn",
+      "desc": "Fn",
+      "key_index": 96,
+      "light_index": 96,
+      "row": 5,
+      "col": 11,
+      "rect": {
+        "left": 515,
+        "top": 237,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 228,
+      "code_hex": "0xE4",
+      "name": "Ctrl_R",
+      "desc": "Ctrl_R",
+      "key_index": 98,
+      "light_index": 98,
+      "row": 5,
+      "col": 12,
+      "rect": {
+        "left": 555,
+        "top": 237,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 80,
+      "code_hex": "0x50",
+      "name": "←",
+      "desc": "←",
+      "key_index": 99,
+      "light_index": 99,
+      "row": 5,
+      "col": 14,
+      "rect": {
+        "left": 606,
+        "top": 246,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 81,
+      "code_hex": "0x51",
+      "name": "↓",
+      "desc": "↓",
+      "key_index": 100,
+      "light_index": 100,
+      "row": 5,
+      "col": 15,
+      "rect": {
+        "left": 646,
+        "top": 246,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    },
+    {
+      "code": 79,
+      "code_hex": "0x4f",
+      "name": "→",
+      "desc": "→",
+      "key_index": 102,
+      "light_index": 102,
+      "row": 5,
+      "col": 16,
+      "rect": {
+        "left": 688,
+        "top": 246,
+        "width": 40,
+        "height": 40
+      },
+      "fnlayer_disable": false
+    }
+  ],
+  "light_modes": [
+    {
+      "id": 1,
+      "lan_id": 521,
+      "name": "静态恒亮"
+    },
+    {
+      "id": 2,
+      "lan_id": 522,
+      "name": "单点亮"
+    },
+    {
+      "id": 3,
+      "lan_id": 523,
+      "name": "单熄灭"
+    },
+    {
+      "id": 4,
+      "lan_id": 524,
+      "name": "繁星点点"
+    },
+    {
+      "id": 5,
+      "lan_id": 525,
+      "name": "漫天飞雪"
+    },
+    {
+      "id": 6,
+      "lan_id": 526,
+      "name": "百花争艳"
+    },
+    {
+      "id": 7,
+      "lan_id": 527,
+      "name": "动态呼吸"
+    },
+    {
+      "id": 8,
+      "lan_id": 528,
+      "name": "光谱循环"
+    },
+    {
+      "id": 9,
+      "lan_id": 529,
+      "name": "彩泉涌动"
+    },
+    {
+      "id": 10,
+      "lan_id": 530,
+      "name": "多彩纵横"
+    },
+    {
+      "id": 11,
+      "lan_id": 531,
+      "name": "随波逐流"
+    },
+    {
+      "id": 12,
+      "lan_id": 532,
+      "name": "峰回路转"
+    },
+    {
+      "id": 13,
+      "lan_id": 533,
+      "name": "一触即发"
+    },
+    {
+      "id": 14,
+      "lan_id": 534,
+      "name": "一石二鸟"
+    },
+    {
+      "id": 15,
+      "lan_id": 535,
+      "name": "涟漪扩散"
+    },
+    {
+      "id": 16,
+      "lan_id": 536,
+      "name": "川流不息"
+    },
+    {
+      "id": 17,
+      "lan_id": 537,
+      "name": "重峦叠嶂"
+    },
+    {
+      "id": 18,
+      "lan_id": 538,
+      "name": "斜风细雨"
+    },
+    {
+      "id": 19,
+      "lan_id": 539,
+      "name": "来回穿梭"
+    },
+    {
+      "id": 20,
+      "lan_id": 540,
+      "name": "关闭背光"
+    }
+  ],
+  "debounce_tiers": [
+    {
+      "level": 1,
+      "title": "一档延迟设定参数约为：",
+      "summary": "有线约2-3毫秒  2.4G约5-6毫秒  蓝牙约12-13毫秒"
+    },
+    {
+      "level": 2,
+      "title": "二档延迟设定参数约为：",
+      "summary": "有线约5-6毫秒  2.4G约7-9毫秒  蓝牙约15-16毫秒"
+    },
+    {
+      "level": 3,
+      "title": "三档延迟设定参数约为：",
+      "summary": "有线约8-9毫秒  2.4G约10-12毫秒  蓝牙约18-19毫秒"
+    },
+    {
+      "level": 4,
+      "title": "四档延迟设定参数约为：",
+      "summary": "有线约13-14毫秒  2.4G约15-17毫秒  蓝牙约23-24毫秒"
+    },
+    {
+      "level": 5,
+      "title": "五档延迟设定参数约为：",
+      "summary": "有线约17-18毫秒  2.4G约19-21毫秒  蓝牙约27-28毫秒"
+    }
+  ]
+}

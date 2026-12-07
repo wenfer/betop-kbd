@@ -1,0 +1,15 @@
+{
+  "name": "betop-kbd-desktop",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Cross-platform Tauri v2 desktop driver for Betop Guofeng 84",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "build:deb": "cargo build --release --manifest-path src-tauri/Cargo.toml && python3 ../scripts/build_deb.py"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}

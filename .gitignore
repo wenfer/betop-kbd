@@ -1,0 +1,11 @@
+reverse/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+desktop/node_modules/
+desktop/src-tauri/target/
+desktop/src-tauri/gen/
